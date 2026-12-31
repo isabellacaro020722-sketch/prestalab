@@ -1,0 +1,42 @@
+%%{init: {'theme':'neutral','themeVariables':{'fontFamily':'Liberation Sans','fontSize':'14px'}}}%%
+erDiagram
+  direction LR
+  usuarios ||--o{ prestamos : solicita
+  equipos ||--o{ prestamos : "se presta en"
+  usuarios ||--o{ bitacora : genera
+  usuarios {
+    int id PK
+    text codigo UK
+    text nombre
+    text correo UK
+    text clave
+    text rol
+    int activo
+  }
+  equipos {
+    int id PK
+    text placa UK
+    text nombre
+    text categoria
+    text ubicacion
+    text estado
+  }
+  prestamos {
+    int id PK
+    int equipo_id FK
+    int usuario_id FK
+    text desde
+    text hasta
+    text estado
+    text solicitado_en
+    text entregado_en
+    text devuelto_en
+    text observacion
+  }
+  bitacora {
+    int id PK
+    int usuario_id FK
+    text fecha
+    text suceso
+    text detalle
+  }

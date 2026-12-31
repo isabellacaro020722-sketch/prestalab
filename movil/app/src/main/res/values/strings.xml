@@ -1,0 +1,20 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app">PrestaLab</string>
+    <string name="servidor">Servidor (ej. 192.168.1.10:3000)</string>
+    <string name="codigo">Código</string>
+    <string name="clave">Clave</string>
+    <string name="ingresar">Ingresar</string>
+    <string name="equipos">Equipos</string>
+    <string name="mis_prestamos">Mis préstamos</string>
+    <string name="buscar">Buscar por nombre o placa</string>
+    <string name="sin_resultados">No hay nada para mostrar</string>
+    <string name="reservar_equipo">Reservar equipo</string>
+    <string name="retiro">Retiro</string>
+    <string name="devolucion">Devolución</string>
+    <string name="reservar">Reservar</string>
+    <string name="reserva_lista">Reserva registrada. Recoge el equipo en el laboratorio.</string>
+    <string name="cancelar_titulo">¿Cancelar la solicitud?</string>
+    <string name="cancelar_si">Sí, cancelar</string>
+    <string name="volver">Volver</string>
+</resources>

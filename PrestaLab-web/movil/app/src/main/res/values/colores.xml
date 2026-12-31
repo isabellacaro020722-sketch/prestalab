@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="marca">#17404A</color>
+    <color name="marca_oscura">#0E2C33</color>
+    <color name="acento">#B47B00</color>
+    <color name="suave">#5B6B70</color>
+    <color name="bien">#22694A</color>
+    <color name="espera">#7D5A00</color>
+    <color name="alerta">#A3301F</color>
+</resources>

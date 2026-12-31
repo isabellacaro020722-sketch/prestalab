@@ -1,0 +1,20 @@
+digraph {
+  graph [rankdir=TB, nodesep=.35, ranksep=.55, fontname="Liberation Sans", fontsize=11, labeljust=l]
+  node [fontname="Liberation Sans", fontsize=10.5, shape=box, style=filled, fillcolor=white, color="#17404a", margin="0.14,0.09"]
+  edge [fontname="Liberation Sans", fontsize=9.5, color="#44565b"]
+  subgraph cluster_h { label="infraestructura/http"; color="#8a979b"; http [label="app.js\nrutas, sesión, roles y errores"] }
+  subgraph cluster_a { label="aplicacion"; color="#8a979b"
+    cp [label="prestamos.js"]; ce [label="equipos.js"]; cu [label="usuarios.js"] }
+  subgraph cluster_d { label="dominio"; color="#17404a"; penwidth=2
+    dp [label="prestamo.js", fillcolor="#17404a", fontcolor=white]; de [label="equipo.js", fillcolor="#17404a", fontcolor=white]; dr [label="errores.js", fillcolor="#17404a", fontcolor=white] }
+  subgraph cluster_q { label="infraestructura/sqlite"; color="#8a979b"
+    rp [label="repoPrestamos"]; re [label="repoEquipos"]; ru [label="repoUsuarios"]; bi [label="bitacora"]; rr [label="consultaReportes"] }
+  subgraph cluster_g { label="infraestructura/seguridad"; color="#8a979b"; cl [label="claves.js"]; tk [label="tokens.js"] }
+  bd [label="SQLite", shape=cylinder]
+  http -> cp; http -> ce; http -> cu; http -> rr [label=" solo lectura"]
+  cp -> dp; cp -> de; ce -> de; cu -> dr; 
+  cp -> rp [style=dashed, label=" puerto"]; ce -> re [style=dashed]; cu -> ru [style=dashed]; cu -> cl [style=dashed]; cu -> tk [style=dashed]
+  cp -> bi [style=dotted, label=" sucesos"]
+  dp -> rp [style=invis]; dr -> cl [style=invis]
+  rp -> bd; re -> bd; ru -> bd; bi -> bd; rr -> bd
+}
